@@ -1,0 +1,302 @@
+/*index.wxss*/
+.container {
+  /* display: flex; */
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: flex-start;
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  font-family: 'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #e3ddd3;
+}
+.custom-nav {
+  position: fixed;
+  right: 20rpx;
+  top: 10rpx;
+  z-index: 100;
+}
+.history-icon {
+  width: 100rpx;
+  height: 100rpx;
+}
+.input-container {
+  
+  align-items: center;
+  /* max-width: 100%; */
+  width: 100%;
+  /* display: flex; */
+  height: 30vh;
+  margin: 4rpx 14rpx;
+  padding: 0;
+
+  /* background-color: red; */
+}
+
+.input-char-container {
+  display: flex;
+  margin-top: 4px;
+  /* 设置为0 */
+  margin-bottom: 0px;
+  margin-left: 2px;
+  width: 100%;
+  align-self: start;
+}
+.img-preview{
+  margin-left: 10px;
+  height: 50px ;
+  width: 50px;
+}
+.img-preview image{
+  max-width: 100%;
+  max-height: 100%;
+}
+.upload-button-wrapper {
+  /* background-color: red; */
+  width: 50%;
+  margin-top: 2px;
+
+}
+
+.upload-button {
+  max-width: 100%;
+  padding: 8px 10px;
+  margin: 2px 4px;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+}
+
+.input-char-wrapper {
+  width: 55%;
+  margin: 2px 4px;
+}
+
+.input-char {
+  padding: 10px;
+  border: 1px solid #000;
+  border-radius: 5px;
+  outline: none;
+  margin-right: 5px;
+}
+
+.input-wrapper {
+  align-items: center;
+  width: 80%;
+  margin: 2px auto;
+  padding: 0;
+  height: 100%;
+}
+
+.button-wrapper {
+
+  width: 100%;
+  margin: 17% 4px;
+
+}
+
+.input {
+  max-width: 100%;
+  /* 输入框占据整个宽度 */
+  min-height: 98%;
+  /* background-color: red; */
+  border: 2px solid #000;
+  border-radius: 5px;
+  outline: none;
+  resize: vertical;
+  padding: 10rpx;
+
+  border-radius: 10px; /* 设置边框的圆角，使边框更加美观 */
+  outline: none; /* 移除焦点时的边框高亮，可选 */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* 添加轻微的阴影，增加立体感，可选 */
+  transition: border-color 0.3s; /* 添加颜色变换的过渡效果，可选 */
+}
+.input:focus {
+  border-color: #b8aa8b; /* 当输入框获得焦点时，改变边框颜色 */
+}
+.button {
+
+  padding: 15rpx 18rpx;
+  margin: 2px 4px;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+}
+
+.button[disabled]{
+  /* color: #fff !important;
+  background: #83764a !important;
+  border-color: #46b8da !important; */
+  background-color: #cccccc !important; /* 被禁用时的背景色 */
+  color: #666666 !important; /* 被禁用时的文字颜色 */
+  opacity: 0.5 !important; /* 调整透明度为半透明 */
+}
+.upload-button[disabled] {
+  background-color: #cccccc !important; /* 被禁用时的背景色 */
+  color: #666666 !important; /* 被禁用时的文字颜色 */
+  opacity: 0.5 !important; /* 调整透明度为半透明 */
+}
+
+
+.image-container {
+  width: 100%;
+  margin-top: 5px;
+  position: relative;
+  top:2%;
+  /* align-items: center; */
+  /* height: 20%; */
+ 
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  border-collapse: collapse;
+}
+
+.note-container{
+  margin: 40rpx 40rpx;
+}
+
+.note-container text{
+  color: #000000; /* 设置文字颜色为黑色 */
+  font-size: 15px; /* 设置字体大小 */
+  font-family: 'Arial'; /* 设置字体，可以使用甲骨文风格的字体 */
+  line-height: 1.5; /* 设置行高 */
+  padding: 10px; /* 设置内边距 */
+  text-align: justify; /* 设置文本对齐方式为两端对齐 */
+}
+
+.generating{
+  display :  flex;
+  margin: 5px 5px;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.generating text{
+  margin :4px 4px;
+  font-size: 18px;
+}
+.loading-container{
+  height: 120rpx ;
+  width: 120rpx;
+  margin:5% auto;
+  /* margin:41rpx 91rpx; */
+
+ 
+  /* transform: translate(-50%, -50%); */
+}
+
+.loading-container image{
+  max-width: 100%;
+  max-height: 100%;
+  animation: rotate 3s infinite linear;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.footer{
+  position: fixed;
+  bottom:1%;
+  left:0.3%;
+  display: flex;
+  /* background-color: black; */
+  width: 100%;
+ flex-wrap: wrap;
+
+
+}
+
+.footer-left{
+  max-width:48%;
+  flex:1;
+  float:left;
+  margin-right: 2px;
+  border-radius: 5px;
+  background-color: rgb(153, 140, 95);
+  color: white;
+}
+
+.footer-right{
+  max-width: 48%;
+  flex:1;
+  float:right;
+  margin-left: 2px;
+  border-radius: 5px;
+  background-color: rgb(153, 140, 95);
+  color:white
+}
+
+.targetImage-container{
+
+  height: 65%;
+  /* background-color: red; */
+  margin-bottom: 20px;
+  padding: 4px;
+  width: 77%;
+  
+
+  margin-left: 10%;
+
+}
+
+.img-border {
+  display: block; /* 确保图片不会有额外的空间 */
+  max-width: 100%; /* 使图片最大宽度不超过其容器宽度 */
+  padding: 0px;
+  /* margin-left: 10%; */
+  border: 1px solid #c9c3b8; /* 细边框 */
+  box-shadow: 2px 2px 4px #b0a89e; /* 轻微的阴影效果 */
+  box-sizing: border-box; /* 边框内嵌 */
+  object-fit: cover; /* 使图片填充，可能会裁剪图片 */
+}
+
+
+.rating-container {
+  display: flex;
+  font-size: 24px;
+  justify-content: center;
+  color: #ccc; /* 默认星星颜色 */
+}
+
+.star {
+  margin-right: 5px;
+}
+
+.rated {
+  color: #f5a623; /* 评分后星星的颜色 */
+}
+
+.submit-button{
+  /* margin-top:5px; */
+  display: inline-block;
+  /* position: absolute; */
+  top:2%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  border-radius: 25px; /* 圆角边框 */
+  border: 2px solid rgba(255, 255, 255, 0.5); /* 半透明边框 */
+  color: #FFF; /* 文字颜色 */
+  text-align: center;
+  outline: none;
+  font-size: 16px;
+  background-color: rgba(0, 0, 0, 0); /* 完全透明背景 */
+  cursor: pointer;
+  transition: all 0.3s ease; /* 过渡效果 */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* 边框阴影 */
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); /* 文字阴影 */
+}

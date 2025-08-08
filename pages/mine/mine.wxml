@@ -1,0 +1,65 @@
+<scroll-view scroll-y style='height:100vh;'>
+  <view style="height: 1%;"></view>
+  <view class='head' wx:if="{{hasuserInfo==true}}">
+    <view class="no-login" bindtap='logout'>
+      <view class='suc-ava'>
+        <view class='avat'>
+          <image style="width: 140rpx; height: 140rpx; border-radius: 50%;" class='user-avatar' src="{{user.avatar}}"></image>
+        </view>
+      </view>
+      <view class='button-login'>{{user.username}}</view>
+
+    </view>
+    <view class='seemore' bindtap='userdetail'>
+      <view class="text">查看</view>
+    </view>
+
+  </view>
+
+  <view class='head' wx:else bindtap='gotologin'>
+    <view class="no-login">
+      <view class='no-ava'>
+        <image class='ava' src="/images/mine/detail_user.png"></image>
+      </view>
+      <view class='button-login'>点我登录</view>
+    </view>
+  </view>
+  <view style="height: 1%;"></view>
+
+  <view class="function-buttons">
+    <view class="button-container"  bindtap="toIndex">
+      <view class="button-contain-1">博物馆简介</view>
+      <view class="button-contain-2">点击我查看信息</view>
+    </view>
+    <view class="button-container" bindtap="toMyInformation">
+      <view class="button-contain-1" >我的积分</view>
+      <view class="button-contain-2" wx:if="{{iflogin==true}}">{{user.scores}}</view>
+      <view class="button-contain-2" wx:if="{{iflogin!==true}}">暂无分数</view>
+    </view>
+  </view>
+  <view class="container2">
+    <view class="history-record" bindtap='tohistory'>
+      <p class="record-text">艺术生成历史记录</p>
+      <p class="record-end">></p>
+    </view>
+    <view class="history-record" bindtap="goToPoints">
+      <text class="record-text" >我的积分</text>
+      <p class="record-end">></p>
+    </view>
+    <view class="history-record" bindtap="aboutUs">
+      <text class="record-text">联系我们</text>
+      <p class="record-end">></p>
+    </view>
+  </view>
+
+  <view bindtap='aboutUs' class='item'>
+    <view class="modal" wx:if="{{showModal}}" catchtap="preventTouchThrough">
+      <view class="modal-content" style="text-align: center;max-width: 60%;">
+        <text>{{modalText}}</text>
+        <image style="max-width: 100%;" src="{{imageUrl}}" mode="aspectFit"></image>
+
+        <button bindtap="closeModal">关闭</button>
+      </view>
+    </view>
+  </view>
+</scroll-view>

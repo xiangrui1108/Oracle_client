@@ -1,0 +1,84 @@
+/* pages/result/result.wxss */
+page {
+  background-color: #dad3c3;
+  height: 100vh;
+}
+
+.center-container {
+  display: flex;
+  justify-content: center;
+  /* 水平居中 */
+  align-items: center;
+  /* 垂直居中 */
+  height: 40%;
+  /* 容器高度，根据需要调整 */
+}
+
+.preview {
+  height: 300rpx;
+}
+
+.img-border {
+  border: 2px solid #c9c3b8;
+  /* 细边框 */
+  box-shadow: 2px 2px 4px #b0a89e;
+  /* 轻微的阴影效果 */
+}
+
+.img {
+  height: 300rpx;
+}
+
+.charFont {
+  font-size: 150rpx;
+}
+
+.numFont {
+
+  font-size: 40rpx;
+
+}
+
+.result {
+  width: 70px;
+  height: 85px;
+  margin: auto;
+  flex: 1;
+  margin-left: 50rpx;
+}
+
+.result-card {
+  /* background-color: #b3935d; */
+  border-top: 20rpx solid #F2F2F2;
+  padding: 30rpx;
+
+}
+
+.result-card .title {
+  font-size: 40rpx;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.wxParse-p {
+  font-size: 28rpx;
+}
+
+latex {
+  width: auto !important;
+}
+
+.empty {
+  width: 750rpx;
+  margin-top: 50rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty .text {
+  margin-left: 15rpx;
+  font-size: 32rpx;
+  color: #333;
+}

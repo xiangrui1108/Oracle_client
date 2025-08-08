@@ -1,0 +1,55 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/pic/pic",
+        "pages/mine/mine",
+        "pages/mine/register/register",
+        "pages/jianjie/jianjie",
+        "pages/camera/camera",
+        "pages/camera/camera/camera",
+        "pages/camera/result/result",
+        "pages/camera/preview/preview",
+        "pages/camera/upload/upload",
+        "pages/chat/chat",
+        "pages/poyi/poyi",
+        "pages/mine/userdetail/userdetail",
+        "pages/mine/userxg/userxg",
+        "pages/mine/login/login",
+        "pages/pic/history/history",
+        "pages/tmp/tmp",
+        "pages/index/detail/detail"
+    ],
+    "tabBar": {
+        "color": "#858585",
+        "selectedColor": "#77301A",
+        "backgroundColor": "#EAE0CC",
+        "borderStyle": "white",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "iconPath": "images/global/home.png",
+                "selectedIconPath": "images/global/home-active.png",
+                "text": "首页"
+            },
+            {
+                "pagePath": "pages/mine/mine",
+                "iconPath": "images/global/mine.png",
+                "selectedIconPath": "images/global/mine-active.png",
+                "text": "我的"
+            }
+        ]
+    },
+    "window": {
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#EAE0CC",
+        "navigationBarTitleText": "易学甲骨",
+        "navigationBarTextStyle": "black"
+    },
+    "networkTimeout": {
+        "request": 1000000
+    },
+    "debug": true,
+    "style": "v2",
+    "sitemapLocation": "sitemap.json",
+    "lazyCodeLoading": "requiredComponents"
+}

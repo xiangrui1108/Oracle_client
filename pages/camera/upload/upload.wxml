@@ -1,0 +1,4 @@
+<!--pages/upload/upload.wxml-->
+<cover-view>
+    <cover-image src="../../../images/icons/up.png" class="img" bindtap="uploadPhoto"></cover-image>
+</cover-view>

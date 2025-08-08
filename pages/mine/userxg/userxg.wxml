@@ -1,0 +1,45 @@
+<view class="container">
+  <view class="avatar-section">
+    <view class="avatar-circle">
+      <image bindtap="chooseImage" src="{{user.avatar}}" class="avatar-img"></image>
+      <input type="file" accept="image/*" style="display: none;" id="uploadInput" bindchange="uploadImage" ></input>
+    </view>
+  </view>
+  <view class='row'>
+    <view class="info-label">
+      <image src="/images/icons/user.png" class="icon"></image>
+    </view>
+    <input class='info-input' bindinput="getmessage" placeholder="请修改用户名" value="{{user.username}}"  />
+
+  </view>
+  <view class='row'>
+    <view class="info-label">
+      <image src="/images/icons/email.png" class="icon"></image>
+    </view>
+    <input class='info-input' bindinput="getemail" placeholder="请修改邮箱" value="{{user.email}}" disabled="true" />
+  </view>
+  <view class='row'>
+    <view class="info-label">
+      <image src="/images/icons/phone.png" class="icon"></image>
+    </view>
+    <input class='info-input' bindinput="getphonenum" placeholder="请修改手机号" value="{{user.phone}}" />
+
+  </view>
+  <view class='row'>
+    <view class="info-label">
+      <image src="/images/icons/password.png" class="icon"></image>
+    </view>
+    <input class='info-input' type="password" bindinput="getNewPassword" placeholder="请输入新密码" value="{{}}" />
+
+  </view>
+  <view class='row'>
+    <view class="info-label">
+      <image src="/images/icons/password.png" class="icon"></image>
+    </view>
+    <input class='info-input' type="password" bindinput="getNewPassword2" placeholder="请确认新密码" value="{{}}"  />
+  </view>
+  <view class="correct-info">
+    <text>正确信息忽略即可></text>
+  </view>
+  <button class="login "  bindtap="check">确认修改</button>
+</view>

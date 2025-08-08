@@ -1,0 +1,10 @@
+<view class="page">
+   <view class="row">
+    <view class="boxbottom1" bindtap="tocamera" >
+     <image class="tp" src='/images/icons/btn-tabs_03.png'></image>
+    <view class="txt">拍照识别</view></view>
+    <view class="boxbottom1" bindtap="uploadPhoto" >
+     <image class="tp" src='/images/camera/upload.svg'></image>
+    <view class="txt">照片上传</view></view>
+  </view>
+  </view>

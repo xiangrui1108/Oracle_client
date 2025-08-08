@@ -1,0 +1,17 @@
+<view class="list-container">
+  <block  wx:for="{{items}}" wx:key="unique">
+    <view class="list-item">
+      <image class="item-image" src="{{item.picUrl}}"></image>
+      <view class="item-detail">
+        <view class="item-rating">
+
+          <block wx:for="{{item.ratingArray}}" wx:key="index">
+            <text class="{{item ? 'star rated' : 'star'}}">★</text>
+          </block>
+
+        </view>
+        <view class="item-time">{{item.time}}</view>
+      </view>
+    </view>
+  </block>
+</view>

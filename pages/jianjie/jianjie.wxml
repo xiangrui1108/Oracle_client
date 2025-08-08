@@ -1,0 +1,29 @@
+<swiper circular="true" indicator-dots="true" snap-to-edge="true" duration="200" style="width:100%;height: 100vh;padding: 0%;margin: 0%;">
+  <swiper-item style="height:100%;display: flex;flex-direction: column;justify-content: center;align-items: center;">
+    <view >
+      <view>
+        <image src="/images/mine/logo.png" style="height:300rpx; width: 300rpx;"></image>
+      </view>
+      <!-- <view class="spxx" style="font-size: 60rpx;" >契文星创</view> -->
+      <text class="js" decode="{{true}}" style="font-size:normal;" >
+        <!-- &nbsp;&nbsp;&nbsp;&nbsp;契文星创是一款推广甲骨文知识与传统文化的人工智能微信小程序。 -->
+        &nbsp;&nbsp;&nbsp;&nbsp;小程序精心打造了五大核心功能，满足不同用户对于甲骨文学习和探索的需求：
+        &nbsp;&nbsp;&nbsp;&nbsp;1、知识闯关：用户在趣味游戏中挑战甲骨文题目，闯关成功可赚积分。
+        &nbsp;&nbsp;&nbsp;&nbsp;2、甲骨助手：能解答甲骨文识别、解读及文化相关问题，助力轻松学习。
+        &nbsp;&nbsp;&nbsp;&nbsp;3、古今转换：实现甲骨文与现代汉字互转，感受文字演变。
+        &nbsp;&nbsp;&nbsp;&nbsp;4、推测甲骨：上传未知甲骨文图片，小程序借助算法推测并转化为现代文字。
+        &nbsp;&nbsp;&nbsp;&nbsp;5、艺术生成：用户消耗积分，就能生成心仪的甲骨文风格艺术作品。
+        &nbsp;&nbsp;&nbsp;&nbsp;积分规则：知识闯关获胜得1积分，5积分可兑换一张甲骨文logo图片。
+      </text>
+
+      <!-- <view class="xx">易学甲骨甲骨文识别平台</view> -->
+      <!-- <view style="margin-top:75rpx;bottom:0;color:green;align-items: center;font-size:small;">>>>右滑查看甲骨文前世今生</view> -->
+    </view>
+  </swiper-item>
+  <swiper-item wx:for="{{intro_List}}" wx:key="index"  style="margin-bottom: 0;">
+    <view class="image-container">
+      <image mode="widthFix" class="centered-image" src="{{item.pic_url}}"></image>
+    </view>
+  </swiper-item>
+  <!-- 更多页面... -->
+</swiper>

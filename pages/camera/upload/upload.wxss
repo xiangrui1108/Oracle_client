@@ -1,0 +1,8 @@
+/* pages/upload/upload.wxss */
+.img {
+  width: 200rpx;
+  height: 200rpx;
+  background-color: #f7f2f2;
+  padding: 30rpx;
+  border-radius: 130rpx;
+}

@@ -1,0 +1,41 @@
+/**index.wxss**/
+page
+{
+  text-align: center;
+  background-color: #f2e8d5;
+}
+.spxx
+{
+  font-size:100%;
+  color:black;
+  font-weight: bold;
+}
+.js
+{
+  padding:15rpx;
+  font-size: 30rpx;
+  display:block;
+  text-align:left;
+}
+.xx
+{
+  color: #999;
+  padding-bottom:100rpx;
+  padding-top:40rpx;
+  font-size:26rpx;
+}
+.centered-image {
+  width: 100vw; /* 视窗宽度 */
+  height: 100vh; /* 视窗高度 */
+  object-fit: fill; /* 拉伸图片填充整个容器，忽略其原始比例 */
+  position: fixed; /* 固定定位 */
+  top: 0;
+  left: 0;
+  z-index: -1; /* 将图片置于内容下方 */
+}
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px; /* 图片之间的间隔，根据需要调整 */
+}

@@ -1,0 +1,163 @@
+page{
+  padding:0;
+  margin: 0;
+  height: 100vh;
+  background-image: url("https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/image_icon/bkglogin.png");
+  background-size: cover; /* 让图片覆盖整个容器，可根据需求调整，如 contain 等 */
+  background-repeat: no-repeat; /* 禁止图片重复 */
+  background-position: center; /* 图片位置居中，可按需调整 */
+}
+.container {
+  position: relative;
+  border-radius: 50rpx 50rpx 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+
+}
+
+.header{
+  /* width: 80%; */
+  margin-top: 22%;
+  margin-bottom: 11%;
+  position: center;
+  align-items: center; /* 使子元素在水平方向居中 */
+  justify-content: center; /* 使子元素在垂直方向居中 */
+  padding-top: -10%;
+  padding-bottom: 4%;
+  display: flex;
+  flex-direction: column; /* 让子元素垂直排列 */
+}
+.header_img{
+  position: relative;
+  height: 250rpx;
+  width: 250rpx;
+}
+.header_txt {
+  margin-top: 5px;   
+  text-align: center;
+  font-family: '黑体'; /* 修改字体，这里以黑体为例 */
+  font-size: 20px ; /* 修改字号 */
+  color: #816C5F;
+  font-weight: 900; /* 添加这行代码将字体加粗 */
+  transform: scale(1.3);
+}   
+
+.inputView {  
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.2); 
+  border-radius: 10rpx; 
+  background-color: #ffffff; 
+  height: 110rpx;
+  width: 90%;
+  border-radius:15px;
+
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 60rpx;
+  border-bottom: 1rpx solid #ccc;
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+  color: #77301A;
+  background: #fff;
+}  
+  
+.loginLab {  
+  align-items: center;
+  margin: 30rpx 20rpx 10rpx 30rpx;  
+  /* font-size: 30rpx;   */
+  float: left;
+  height: 60rpx;
+  width: 60rpx;
+}  
+.inputText {  
+  height: 100%;
+  float: left;
+  padding-left:15rpx;
+  padding-bottom: 8rpx;
+  text-align: left;
+}  
+
+.inputText1 {  
+  height: 100%;
+  float: left;
+  padding-left:15rpx;
+  padding-bottom: 8rpx;
+  text-align: left;
+}  
+.line {  
+  width: 100%;  
+  height: 2rpx;  
+  background-color: #cccccc;  
+  margin-top: 2rpx;  
+} 
+.binddd .img
+{
+  margin: 20rpx 0;
+  height:40rpx;
+  width:40rpx;
+}
+.binddd
+{
+  float: right;
+  height:100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 30rpx;
+  
+}
+.password{
+  padding-left: 20rpx;
+  text-align: left;
+  border-style: solid;
+  border-radius: 28rpx;
+  border-width: 2rpx;
+}
+.register{
+  background-color: transparent;
+  font-size:100%;
+  color: #665540;
+  width: 90%;
+  text-align: left;
+}
+.register::after{
+  border: 0;
+}
+.login{
+  letter-spacing: 20rpx;
+  margin-top: 20rpx;
+  min-width: 90%;
+  height: 100rpx;
+  line-height: 70rpx;
+  font-family: '黑体'; /* 修改字体，这里以黑体为*/
+  font-size: 110%;
+  color:white;
+  border-radius: 15px;
+  background-color: #77301A;
+}
+
+.radio-group {
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 100rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.radio-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.radio-row label {
+  display: flex;
+  align-items: center;
+  margin:0 20rpx;
+}

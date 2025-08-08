@@ -1,0 +1,38 @@
+<view class="container">
+  <view class = "header">
+    <image class ="header_img" src="/images/mine/logo.png" mode=""/>
+    <!-- <view class = "header_txt">易学甲骨</view> -->
+  </view>
+  <view class="inputView">
+    <image src="/images/icons/user.png" class="loginLab"></image>
+    <input class="inputText" placeholder="请输入用户名" bindinput="getmessage" />
+  </view>
+  <view class="inputView">
+    <image src="/images/icons/password.png" class="loginLab"></image>
+    <input class="inputText1" placeholder="请输入密码" type="{{inputType}}" bindinput="getpassword"></input>
+    <view class='binddd'>
+      <image src="{{image}}" class="img" bindtap="seepass"></image>
+    </view>
+  </view>
+
+  <view class="register" bindtap="zhuce">
+    <p>还没有账号？</p>
+    <p style="font-weight: bolder;">去注册></p>
+  </view>
+
+  <button class="login" bindtap="check">登录</button>
+  <view style="height: 2vh;"></view>
+  <view class="radio-group">
+      <radio-group bindchange="radioChange">
+        <view class="radio-row">
+          <label>
+            <radio value="option1" />专业版
+          </label>
+          <label>
+            <radio value="option2" checked/>社区版
+          </label>
+        </view>
+      </radio-group>
+  </view>
+  <view style="height: 4vh;"></view>
+</view>

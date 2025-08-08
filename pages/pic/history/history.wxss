@@ -1,0 +1,63 @@
+page{
+  background-color: #ECE2CF;
+}
+
+.list-container {
+  margin-top: 20rpx;
+  display: flex;
+  flex-direction: column;
+  padding: 20rpx; /* 容器内边距 */
+  margin-bottom: 20rpx;
+}
+
+.list-item {
+  display: flex;
+  align-items: flex-end; 
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 10px; 
+  border: 1px solid #e0e0e0; 
+  border-radius: 20rpx; /* 圆角 */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  background-color: #836E604D; /* 背景色 */
+
+}
+
+.item-image {
+  width: 100px;
+  height: 100px;
+  margin-right: 20px;
+  border-radius: 10rpx; /* 图片圆角 */
+}
+
+.item-detail {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #665540;
+}
+
+.item-rating {
+  margin-left: auto;
+  display: flex;
+  color: #665540;
+}
+
+.star, .rated {
+  margin-right: 4px; /* 星星间隔 */
+  font-size: 20px;
+}
+
+.star {
+  color: #77301A4D; /* 默认星星颜色 */
+}
+
+.rated {
+  color: #77301A; /* 填充星星的颜色 */
+}
+
+.item-time {
+  font-size: 14px; /* 时间字体大小 */
+  color: #665540;
+  margin-top: 5px;
+}

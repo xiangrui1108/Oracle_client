@@ -1,0 +1,75 @@
+<view class="container" style="height: {{viewHeight}}vh;">
+  <view class="input-char-container" style="margin-bottom: 4rpx;">
+    <view class="upload-button-wrapper" bindtap="uploadImage"><button class="upload-button" disabled="{{upload_flag}}">上传文字图片</button></view>
+    <view class="img-preview">
+      <image wx:if="{{charUrl}}" class="img-border" src="{{charUrl}} " mode="aspectFit" />
+    </view>
+    <view class="custom-nav">
+      <image src="/images/icons/history.svg" class="history-icon" bindtap="goToHistory"></image>
+    </view>
+  </view>
+  <view class="input-container" >
+    <view class="input-wrapper" >
+      <textarea class="input" placeholder="请输入艺术字样式" bindinput="onInput"></textarea>
+    </view>
+
+  </view>
+  <view class="button-wrapper" style="margin-top: 22rpx;margin-bottom: 22rpx;display: flex;">
+    <view style="display: block;flex:1;margin-left: 4rpx;padding-left:100rpx;padding-top: 16rpx;font-size: large;color:red;">当前积分：{{scores}}</view>
+    <button class="button" style="float:right;margin-right: 110rpx;flex:1;" bindtap="testGenerateImage" disabled="{{upload_flag}}">生成</button>
+  </view>
+  <view class="note-container" style="margin-top: 40rpx;" wx:if="{{stage==0}}">
+    <view></view>
+    <text>
+      请点击 “上传文字图片” 上传文字图片
+    </text>
+    <text>
+      白底黑字图片效果最佳！
+    </text>
+    <text>
+      在输入框中输入定制艺术字的风格
+    </text>
+    <text>
+      点击 “生成” 按钮，耐心等待我们为您生成艺术字吧
+    </text>
+  </view>
+  <view class="note-container" wx:if="{{stage == 1 }}">
+    <view class="loading-container">
+      <image src="/images/pics/loading.svg"></image>
+    </view>
+    <text style="font-size: large;">
+      请耐心等待，图片正在生成中
+    </text>
+  </view>
+  <view class="image-container" wx:if="{{stage==2}}">
+    <view class="targetImage-container " wx:if="{{targetUrl}}">
+      <image class="img-border" src="{{targetUrl}}" />
+    </view>
+
+    <view class="rating-container">
+
+      <block wx:for="{{[1, 2, 3, 4, 5]}}" wx:key="*this">
+        <view class="star" bindtap="{{hasRated? '' : 'rateImage'}}" data-score="{{item}}">
+          <text class="{{score >= item ? 'rated' : ''}}">★</text>
+        </view>
+      </block>
+    </view>
+    <view style="text-align: center;margin-top: 5px;">喜欢这张图片吗？为它打个分吧!</view>
+    <button class="submit-button" bindtap="submitStar">提交评价</button>
+    <view class="footer">
+      <button class="footer-left" bindtap="saveImage">保存到相册</button>
+      <button class="footer-right" bindtap="keepGenerating">继续生成</button>
+    </view>
+  </view>
+  <view wx:if="{{stage==3}}" style="margin-top: 20px;">
+    <text style="font-size: bold; font-size: large;">Oops..</text>
+    <text>
+      出现了错误，请稍后再试
+    </text>
+    <view class="footer">
+      <button class="footer-left" bindtap="keepGenerating">继续生成</button>
+      <button class="footer-right" bindtap="returnToIndex">返回主页</button>
+    </view>
+  </view>
+
+</view>

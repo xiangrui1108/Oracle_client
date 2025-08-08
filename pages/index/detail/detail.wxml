@@ -1,0 +1,7 @@
+<!-- pages/detail/detail.wxml -->
+<view class="detail-container" style="background-image: url({{image}}); background-size: cover;">
+  <view class="detail-content">
+    <view class="detail-title">{{title}}</view>
+    <view class="detail-desc">{{desc}}</view>
+  </view>
+</view>

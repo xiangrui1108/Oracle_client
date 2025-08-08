@@ -1,0 +1,82 @@
+page{
+
+  background-image: url("https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/images/mine/userbackground.png");
+  background-color: #EBE3D0;
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-position: center; 
+}
+.container {
+  padding: 5px;
+}
+
+.avatar-section {
+  margin-top: 120rpx;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50rpx;
+  border-radius: 50%;
+}
+.avatar-circle {
+  width: 170rpx;
+  height: 170rpx;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 30rpx;
+  padding: 15rpx;
+  margin-bottom: 30rpx;
+  width: 85%;
+  box-shadow: 0px 3rpx 0px 1rpx #ada7a6;
+}
+.info-label {
+  width: 70rpx;
+  margin-right: 15rpx;
+  margin: 10rpx 20rpx 10rpx 30rpx;  
+}
+.icon {
+  width: 60rpx;
+  height: 60rpx;
+}
+
+.info-input{
+  width: 100%;
+  padding: 0px 10px; 
+  margin: 5rpx 0;
+  color: #9B9A97;
+  height: 70rpx;
+}
+/* .info-input.focus {
+  box-shadow: 10px 10px 10px rgba(74, 144, 226, 0.5); 
+} */
+.correct-info {
+  color: #8c8c8c;
+  width: 88%;
+  display: flex;
+  justify-content: flex-end;
+  flex-grow: 1;
+  color: #665540;
+}
+
+.login{
+  color: white;
+  background-color: #77301A;
+  padding: 30rpx;  
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  margin-top: 100rpx;
+  font-weight: normal;
+}

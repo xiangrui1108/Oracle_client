@@ -1,0 +1,58 @@
+<view class="container">
+  <view class="header">注册</view>
+
+
+  <view class='row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/user.png"></image>
+      <input class='info-input' bindinput="getmessage" placeholder="请输入用户名" />
+    </view>
+  </view>
+  <view class='row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/email.png"></image>
+      <input class='info-input' bindinput="getemail" placeholder="请输入邮箱" />
+    </view>
+  </view>
+  <view class='row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/password.png"></image>
+      <input class='info-input' bindinput="getpassword" placeholder="请输入密码" type="{{inputType1}}" />
+      <view class='binddd'>
+        <image src="{{image1}}" class="img" bindtap="seepass1"></image>
+      </view>
+    </view>
+  </view>
+  <view class='row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/password.png"></image>
+      <input class='info-input' bindinput="getrptpassword" placeholder="再次输入密码" type="{{inputType}}" />
+    </view>
+    <view class='binddd'>
+      <image src="{{image}}" class="img" bindtap="seepass"></image>
+    </view>
+
+  </view>
+  <view class='row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/phone.png"></image>
+      <input class='info-input' bindinput="getphonenum" placeholder="请输入手机号" />
+      
+    </view>
+  </view>
+  <view class = 'row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/yanzhengma.png"></image>
+      <input class='info-input' bindinput="getyzm" placeholder="请输入验证码" />
+      <button class='yanzhengmabtn' bindtap='getCode' disabled='{{ifcan}}' style="background-color:{{color}}">{{showyzm}}</button>
+    </view>
+  </view>
+  <view class='row'>
+    <view class='info'>
+      <image class="input-icon" src="/images/icons/user.png"></image>
+      <input class='info-input' bindinput="gettjr" placeholder="请输入邀请人（选填）" />
+    </view>
+  </view>
+
+  <button class="login" bindtap="check">注册</button>
+</view>

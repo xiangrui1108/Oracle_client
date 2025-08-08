@@ -1,0 +1,78 @@
+<view class="container">
+  <view class="title-bar">
+    <view class="switch-btn" bindtap="switchConversionType">
+      <text style="font-weight: bolder;">{{conversionType === 'simplifiedToOracle'? '简体字 ' : '甲骨文 '}}</text>
+      <!-- <text> -> </text> -->
+      <image src="/images/poyi/Frame.png" class="headerimg"/>
+      <text style="font-weight: lighter;">{{conversionType === 'simplifiedToOracle'? ' 甲骨文' : ' 简体字'}}</text>
+    </view>
+  </view>
+  <view class="image-container">
+    <!-- 转简体  src="{{imageBase64}}" -->
+    <image src="data:image/jpeg;base64,{{imageBase64}}"  mode="aspectFill" class = "image-image"  wx:if="{{conversionType ==='oracleToSimplified' && isloadingimg}}"  bind:tap="tocamera"
+    style="width: 100%;"
+    ></image>
+
+    <image src="{{imageBase64}}"  mode="aspectFill" class = "image-image"  wx:if="{{conversionType ==='oracleToSimplified' && !isloadingimg}}"  bind:tap="tocamera"></image>
+
+    <!-- 转古文 -->
+    <image src="{{imageSrc2}}" mode="aspectFill" class = "image-image"  wx:if="{{conversionType ==='simplifiedToOracle' & !simpleisloadingimg}}"></image>
+
+    <image src="{{simpleimageBase64}}" mode="aspectFill" class = "image-image"  wx:if="{{conversionType ==='simplifiedToOracle' & simpleisloadingimg}}"></image>
+
+    <view class= "show-container">
+      <image src="/images/poyi/Rectangle4.png" class="show-image"></image>
+      <!-- 转简体  -->
+      <view class="show-text" wx:if="{{conversionType ==='oracleToSimplified'}}">{{textgu}}</view>
+
+      <!-- 转古文 -->
+      <view class="show-text"  wx:if="{{conversionType ==='simplifiedToOracle'}}">{{textsimple}}</view>
+
+      <view class= "show-continue" wx:if="{{conversionType ==='oracleToSimplified' && isLoaded}}" bindtap="tocamera">继续识别</view>
+    </view>
+  </view>
+  <view class="loadingtext" wx:if="{{isloadingimg & !isLoaded & conversionType ==='oracleToSimplified'}}">
+      图片正在识别中，请稍等片刻...
+  </view>
+  <view wx:if="{{conversionType ==='oracleToSimplified' & isLoaded & isSuccess}}" class="oracle-specific-part">
+    <view class="part-container">
+      <image src="/images/poyi/Rectangle4.png" class="partshow-image"></image>
+      <view class="part-text">古今文字对比</view>
+      <view class="part-right"  bindtap="toaihelper">点击查看AI释义></view>
+    </view>
+    <view class="imagecontain">
+      <view class="imagecontain_img" style="margin-right:15rpx">
+        <image src="{{charData.obc}}"  />
+      </view>
+      <view class="imagecontain_img"
+      style="margin-left:15rpx">
+        <text>{{charData.sWord}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="loadingtextfail" wx:if="{{conversionType ==='oracleToSimplified' & isLoaded & !isSuccess}}">
+    <p>未匹配到对应的简体字</p>
+    <p>有待考古工作进一步发掘,敬请期待!</p>
+  </view>
+
+
+  <view wx:if="{{conversionType ==='simplifiedToOracle'}}" class="simplified-specific-part">
+    <view class="input-container"  wx:if="{{!simpleisloadingimg & !simpleisSuccess}}">
+      <input type="text" placeholder="请输入需要转换的汉字" bindinput="handleInput"  class="input-box"/>
+      <view bindtap="convert" class="convert-button">转换</view>
+    </view>
+    <view class="input-container"  wx:if="{{ simpleisLoaded& simpleisSuccess}}">
+      <input type="text" placeholder="请输入需要转换的汉字" bindinput="handleInput"  class="input-box"/>
+      <view bindtap="convert" class="convert-button">转换</view>
+    </view>
+  </view>
+  <view class="loadingtext" wx:if="{{simpleisloadingimg & !simpleisLoaded & !simpleisSuccess &conversionType ==='simplifiedToOracle'}}">
+      图片正在识别中，请稍等片刻...
+  </view>
+  <view class="loadingtextfail" wx:if="{{conversionType ==='simplifiedToOracle' & isLoaded & !isSuccess}}">
+    <p>未匹配到对应的简体字</p>
+    <p>有待考古工作进一步发掘,敬请期待!</p>
+  </view>
+</view>
+

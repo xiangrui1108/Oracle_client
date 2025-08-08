@@ -1,0 +1,39 @@
+<!--pages/result/result.wxml-->
+<view class="center-container">
+  <image src="data:image/jpeg;base64,{{imageBase64}}" class="img-border" style="width: 60%;"></image>
+</view>
+<view class="result-card" wx:if="{{!isSuccess & isLoaded}}">
+  <view class="empty">
+    <l-icon name="warning" size="32"></l-icon>
+    <view class="text">未能正确识别</view>
+  </view>
+  <view class="empty">
+    <view class="text">该字有待考古工作进一步发掘,敬请期待!</view>
+  </view>
+</view>
+
+<view class="result-card" style="text-align: center;" wx:if="{{!isLoaded}}">
+  <text>图片正在识别中，请稍等片刻</text>
+</view>
+
+<block wx:if="{{isLoaded & isSuccess}}">
+  <view class="result-card">
+    <view class="title" bindtap="toAI">>>>点击此处 AI 释义</view>
+  </view>
+
+  <view class="result-card">
+    <view class="title">识别结果:</view>
+    <view style="margin: 20rpx;font-size: 40rpx;margin-bottom: 30rpx;">您输入的甲骨文可能是：</view>
+    <view style="display: flex;">
+      <view style="width: 50% ;height: 150px;margin: auto;flex:1;margin-right: 55rpx;">
+        <image style="max-width: 100%;max-height: 100%;" class="img-border" src="{{charData.charUrl}}"></image>
+      </view>
+      <view class="{{isNum ? 'numFont' : 'charFont'}} result">
+        <text>{{charData.sWord}}</text>
+      </view>
+    </view>
+  </view>
+</block>
+<view wx:if="{{isLoaded}}" style="position: fixed; right: 20rpx;bottom: 20rpx;z-index: 999;">
+  <button style="background-color: burlyw ood;min-width: 350rpx;" bind:tap="gotoCamera"> 继续识别</button>
+</view>

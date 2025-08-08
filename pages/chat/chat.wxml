@@ -1,0 +1,41 @@
+<view>
+
+  <scroll-view scroll-y scroll-into-view='{{toView}}' style='height: {{scrollHeight}};'>
+    <!-- <view class='scrollMsg'> -->
+    <block wx:key wx:for='{{msgList}}' wx:for-index="index">
+      <view wx:if='{{item.speaker=="server"}}' id='msg-{{index}}' style='display: flex; padding: 2vw 11vw 2vw 2vw;'>
+        <view style='width: 11vw; height: 11vw;'>
+          <!-- <image style='width: 11vw; height: 11vw; border-radius: 10rpx;' src='../../images/chat/server.svg'></image> -->
+          <image style='width: 11vw; height: 11vw; border-radius: 10rpx;' src='../../images/chat/logo.png'></image>
+        </view>
+        <view style='width: 4vw; height: 11vw; margin-left: 0.5vw; display: flex; align-items: center; z-index: 9;'>
+          <image style='width: 4vw;' mode='widthFix'></image>
+        </view>
+        <view class='leftMsg'>{{item.content}}</view>
+      </view>
+
+
+      <view wx:else id='msg-{{index}}' style='display: flex; justify-content: flex-end; padding: 2vw 2vw 2vw 11vw;'>
+        <view class='rightMsg'>{{item.content}}</view>
+        <view style='width: 4vw; height: 11vw; margin-right: 0.5vw; display: flex; align-items: center; z-index: 9;'>
+          <image style='width: 4vw;' mode='widthFix'></image>
+        </view>
+        <view style='width: 11vw; height: 11vw;'>
+          <image style='width: 11vw; height: 11vw; border-radius: 10rpx;' src='{{user.avatar}}'></image>
+        </view>
+      </view>
+
+    </block>
+    <!-- </view> -->
+
+    <!-- 占位 -->
+    <view style='width: 100%; height: 18vw;'></view>
+  </scroll-view>
+
+  <view class='inputRoom' style='bottom: {{inputBottom}}'>
+    <input style="word-break:break-all;" bindconfirm='sendClick' adjust-position='{{false}}' value='{{inputVal}}' confirm-type='send' bindfocus='focus' bindblur='blur' bindinput="getInput" disabled="{{false}}"></input>
+    <view style="width: 25px;" bindtap="sendBtn" bindfocus='focus' bindblur='blur'>
+      <image style="max-width: 100%;max-height: 100%;" src="/images/chat/send.svg"></image>
+    </view>
+  </view>
+</view>

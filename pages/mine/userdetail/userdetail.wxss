@@ -1,0 +1,91 @@
+page{
+  /* background-color: #dad3c3; */
+  background-image: url("https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/images/mine/userbackground.png");
+  background-color: #EBE3D0;
+  background-size: cover; /* 让图片覆盖整个容器，可根据需求调整，如 contain 等 */
+  background-repeat: no-repeat; /* 禁止图片重复 */
+  background-position: center; /* 图片位置居中，可按需调整 */
+}
+.content{
+  padding: 20px;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.avatar-container {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-bottom: -50px; /* 让头像部分覆盖表格上边框 */
+  z-index: 1;
+  border: rgb(26, 29, 28),solid,2px;
+  margin-top: 10%;
+}
+
+.user-avatar {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 4px solid #fff; 
+}
+
+.item-container {
+  border: 1px solid #e0e0e0;
+  border-top: none; 
+  border-radius: 5px;
+  padding-top: 130rpx; /* 预留头像覆盖的空间 */
+  background-color: #F5F1E7;
+  border-radius: 10px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100rpx;
+  /* background-color: transparent; */
+  padding: 24rpx;
+  border-radius: 20rpx;
+  border-top: 1px solid #CEC2B14D;
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+}
+
+.left {
+  /* margin-left: 14rpx; */
+  color: #816C5F;
+  font-weight: bold;  
+  font-size: 30rpx;
+
+}
+.right {
+  color: #816C5F;
+  font-size: 30rpx;
+}
+
+.right-ex {
+  margin-top: 20rpx;
+  display: flex;
+  font-size: 30rpx;
+  margin-right: 10rpx;
+  color: #826D60;
+  justify-content: flex-end;
+  flex-grow: 1;
+
+}
+
+.logout-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 160rpx;
+}
+.left-ex{
+  color: white;
+  background-color: #77301A;
+  padding: 30rpx;
+  border-radius: 15px;
+}

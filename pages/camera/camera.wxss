@@ -1,0 +1,48 @@
+/* pages/camera/camera.wxss */
+page{
+  background-image: url('https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/photo-background.png');
+}
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%; /* 使页面占满整个屏幕高度 */
+
+}
+
+
+.row {
+  margin-top:40%;
+  display: flex; /* 启用flex布局 */
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  width: 100%; /* 使.row元素宽度占满整个屏幕宽度 */
+}
+
+
+.boxbottom1 {
+  display: flex; /* 启用flex布局 */
+  flex-direction: column; /* 垂直排列子元素 */
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  margin: 0 30px; /* 如果需要在按钮之间留出空间 */
+  margin-top: 100px;
+}
+
+
+.tp {
+  width: 70px; /* 或者根据需要设置图片大小 */
+  height: 70px; /* 或者根据需要设置图片大小 */
+  margin-bottom: 5px; /* 文字和图片之间的间隔 */
+  padding: 2px;
+  box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.2); /* 给边框添加阴影，增加立体感 */
+  border-radius: 5px; /* 边框圆角 */
+}
+
+.txt{
+  margin-top: 10rpx;
+  font-size: large;
+  color: #87868B;
+}
+
+

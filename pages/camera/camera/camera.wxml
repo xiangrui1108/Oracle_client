@@ -1,0 +1,6 @@
+<!--pages/camera/camera/camera.wxml-->
+<camera device-position="back" flash="auto" class="camera" mode=""></camera>
+<cover-view class="bottom">
+    <cover-image src="../../../images/icons/photo.png" class="img" bindtap="takePhoto"></cover-image>
+</cover-view>
+

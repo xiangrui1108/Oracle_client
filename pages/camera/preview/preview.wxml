@@ -1,0 +1,10 @@
+<view class="flex">
+  <canvas canvas-id="myCanvas" 
+          bindtouchstart="touchStart" 
+          bindtouchmove="touchMove" 
+          bindtouchend="touchEnd"
+          class="canvas1"></canvas>
+  <button class="cutImageBtn" bindtap="cutImage">
+  裁剪完成
+  </button>
+</view>

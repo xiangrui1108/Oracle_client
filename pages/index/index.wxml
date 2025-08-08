@@ -1,0 +1,66 @@
+<!--index.wxml-->
+<!-- scroll-y="true" -->
+<!-- <scroll-view class="container" scroll-into-view="{{toView}}" scroll-top="{{scrollTop}}"> -->
+<scroll-view class="container">
+  <!-- <view class="top" style="background-image: url('https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/main.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;"></view> -->
+  <swiper indicator-dots="{{indicatorDots}}" autoplay="{{autoplay}}" interval="{{interval}}" duration="{{duration}}" class="swiper-box" id="top" bind:tap="tojianjie" > 
+
+    <block wx:for-items="{{banner_list[0].banner}}" wx:key="index">
+
+      <swiper-item>
+        <image class="slide-image" src="{{item.pic_url}}" bindtap="xx" />
+        <view class="text-bottom-left" >
+          <text style="font-size: 20pt;">{{month}}月\n</text>
+          <text>农历{{lunarmonth}}{{lunarday}}</text>
+        </view>
+        <text class="text-bottom-right">{{day}}</text>
+      </swiper-item>
+
+    </block>
+  </swiper>
+  <view class="output" style="margin-top: {{-14}}rpx;">
+
+    <view class="row">
+
+      <view class="boxbottom1" bindtap="tochat">
+        <image class="tp image-border" src='https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/images/iconmenu2.png'></image>
+        <view class="txt">甲骨助手</view>
+      </view>
+      <view class="boxbottom1" bindtap="toPoyi">
+        <image class="tp image-border" src='https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/images/iconmenu3.png'></image>
+        <view class="txt">古今转换</view>
+      </view>
+
+      <view class="boxbottom1" bindtap="topic">
+        <image class="tp image-border" src='https://jgwlxr.obs.cn-south-1.myhuaweicloud.com/images/iconmenu5.png'></image>
+        <view class="txt">艺术生成</view>
+      </view>
+    </view>
+
+  <view>
+  </view>
+    <view style="margin-bottom: 1%;">
+      <text class="subtitle-down">▲甲骨小知识</text>
+    </view>
+    <swiper indicator-dots="{{indicatorDotsdown}}" autoplay="{{autoplaydown}}" interval="{{intervaldown}}" duration="{{durationdown}}" circular="{{circulardown}}" class = "down-swiper">
+      <swiper-item>
+        <scroll-view scroll-x="true" class="scroll-view">
+          <block wx:for="{{downitems}}" wx:key="index">
+            <view class="scroll-view-item" data-index="{{index}}" bindtap="navigateToDetail">
+              <image src="{{item.image}}" class="swiper-image"></image>
+              <view class="item-title">{{item.title}}</view>
+              <view class="item-desc">
+                <block >
+                  {{item.desc}}
+                </block>
+              </view>
+            </view>
+          </block>
+        </scroll-view>
+      </swiper-item>
+    </swiper>
+
+
+  </view>
+
+</scroll-view>
